@@ -1,0 +1,17 @@
+{
+  "name": "flashreq",
+  "version": "0.1.0",
+  "description": "A browser overlay API tester that automatically discovers project endpoints (Postman-like, zero config).",
+  "author": "kraadev29 <kraadev29@gmail.com>",
+  "keywords": ["api", "rest", "postman", "overlay", "devtools", "api-tester"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kraadev/flashreq.git"
+  },
+  "homepage": "https://github.com/kraadev/flashreq#readme",
+  "bin": { "flashreq": "bin/flashreq.js" },
+  "main": "src/server.js",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "overlay", "README.md"],
+  "license": "MIT"
+}
