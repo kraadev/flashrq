@@ -203,7 +203,7 @@ In this mode, FlashReq internal endpoints enable CORS. However, cookies, session
 ## Contributing
 
 ```bash
-git clone https://github.com/kraadev/flashreq.git
+git clone https://github.com/kraadev/flashrq.git
 cd flashreq
 npm install
 node bin/flashreq.js --target 3000 --dir .

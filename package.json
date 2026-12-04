@@ -6,9 +6,9 @@
   "keywords": ["api", "rest", "postman", "overlay", "devtools", "api-tester"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kraadev/flashreq.git"
+    "url": "git+https://github.com/kraadev/flashrq.git"
   },
-  "homepage": "https://github.com/kraadev/flashreq#readme",
+  "homepage": "https://github.com/kraadev/flashrq#readme",
   "bin": { "flashreq": "bin/flashreq.js" },
   "main": "src/server.js",
   "engines": { "node": ">=18" },
